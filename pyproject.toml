@@ -18,7 +18,7 @@ dependencies = [
   "platformdirs>=4,<5",
   "keyring>=25,<26",
   "filelock>=3.18,<4",
-  "pypdf>=6.18,<7",
+  "pypdf>=6.18,<8",
 ]
 
 [project.scripts]
